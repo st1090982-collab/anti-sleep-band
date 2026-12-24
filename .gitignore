@@ -1,0 +1,17 @@
+# Signing keys - NEVER commit
+sign/
+quickapp/sign/
+*.pem
+private.pem
+certificate.pem
+
+# Build output
+dist/
+quickapp/dist/
+build/
+
+# Dependencies
+node_modules/
+
+# OS / editor
+.DS_Store
