@@ -1,12 +1,12 @@
 # 防睡眠 Anti-Sleep
 
-![專注時，別再睡著了](images/anti-sleep-promo-1.png)
+![專注時，別再睡著了](preview1.png)
 
 **專注時，別再睡著了。** 靜止太久就震動叫醒你的小米手環小程式（Vela Quick App）。開啟後若手腕靜止超過設定時間，手環會震 2 秒、停 1 秒重複震動，直到你完成喚醒驗證才停止。
 
-![靜止就震](images/anti-sleep-promo-2.png)
-![依序點 1-2-3-4](images/anti-sleep-promo-3.png)
-![照你的節奏設定](images/anti-sleep-promo-4.png)
+![靜止就震](preview2.png)
+![依序點 1-2-3-4](preview3.png)
+![照你的節奏設定](preview4.png)
 
 ## 功能
 
