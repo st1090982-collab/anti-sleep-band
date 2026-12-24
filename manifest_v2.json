@@ -1,0 +1,60 @@
+{
+  "item": {
+    "id": "com.mibandapp.fangshuimian",
+    "restype": "quick_app",
+    "name": "防睡眠 Anti-Sleep",
+    "description": "專注時，別再睡著了。\n手腕靜止太久（15 秒／30 秒／1 分鐘／2 分鐘可選），手環就會震 2 秒停 1 秒、一直震到你醒。\n醒來要依序點 1→2→3→4 才會停止，點錯會重新出題；也可以在設定關閉喚醒驗證，按「我醒了」直接停。\n支援繁體中文／简体中文／English，設定會記住。\n注意：只能在 App 前台亮屏常亮時監測，熄屏或離開 App 會停止，常亮會增加耗電，可隨時滑動關閉；這是加速度靜止偵測，不是手環內建睡眠狀態。\n相容性：小米手環 10 已實機驗證；手環 9／9 Pro／10 Pro／11 目前僅模擬器驗證，未實機測試。",
+    "preview": [
+      "preview1.png",
+      "preview2.png",
+      "preview3.png",
+      "preview4.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "milittlekuo273",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "icon": "github-logo",
+      "title": "GitHub",
+      "url": "https://github.com/st1090982-collab/anti-sleep-band"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.7.3",
+      "file_name": "com.mibandapp.fangshuimian.release.1.7.3.rpk"
+    },
+    "xmb9p": {
+      "version": "1.7.3",
+      "file_name": "com.mibandapp.fangshuimian.release.1.7.3.rpk"
+    },
+    "xmb10": {
+      "version": "1.7.3",
+      "file_name": "com.mibandapp.fangshuimian.release.1.7.3.rpk"
+    },
+    "xmb10nfc": {
+      "version": "1.7.3",
+      "file_name": "com.mibandapp.fangshuimian.release.1.7.3.rpk"
+    },
+    "xmb10p": {
+      "version": "1.7.3",
+      "file_name": "com.mibandapp.fangshuimian.release.1.7.3.rpk"
+    },
+    "xmb11": {
+      "version": "1.7.3",
+      "file_name": "com.mibandapp.fangshuimian.release.1.7.3.rpk"
+    },
+    "xmb11nfc": {
+      "version": "1.7.3",
+      "file_name": "com.mibandapp.fangshuimian.release.1.7.3.rpk"
+    }
+  },
+  "ext": {}
+}
